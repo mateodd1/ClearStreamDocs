@@ -14,8 +14,7 @@
 </p>
 <p align="center">
   <strong><a href="PRIVACY.md">Política de privacidad</a></strong> ·
-  <a href="#capturas">Capturas</a> ·
-  <a href="#descarga-y-proyecto">Descarga y proyecto</a>
+  <a href="#capturas">Capturas</a>
 </p>
 
 > **Tú eliges las fuentes.** ClearStream no incluye listas, canales ni contenidos de terceros. Añade tus propias fuentes o abre archivos de vídeo y música del dispositivo.
@@ -56,14 +55,6 @@ ClearStream guarda tus listas, credenciales, favoritos y ajustes en el dispositi
 La aplicación solicita las listas, guías, logos y emisiones directamente a los servidores que configuras o que indica tu proveedor. Esos servicios pueden recibir tu dirección IP y las credenciales necesarias. Si configuras un proxy, también puede intervenir en la conexión.
 
 **[Leer la política de privacidad completa](PRIVACY.md)** para móvil y tableta (`com.clearstream`) y Android TV (`com.clearstream.tv`).
-
-## Descarga y proyecto
-
-El [repositorio de ClearStream](https://github.com/mateodd1/ClearStream) es privado. Si tienes acceso, encontrarás en [dist/](https://github.com/mateodd1/ClearStream/tree/main/dist) los paquetes de la **versión 1.3.5 (40)** y sus sumas SHA-256:
-
-- **Móvil y tableta:** `ClearStream-1.3.5.apk`.
-- **Android TV:** `ClearStream-TV-1.3.5.apk`.
-- **Distribución móvil en Google Play:** `ClearStream-1.3.5.aab`. Este formato no se instala directamente.
 
 ## Documentación y contacto
 
